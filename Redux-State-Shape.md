@@ -14,5 +14,5 @@ store = {
         },
         optionalOrderedList: []
     }
-   }
+}
 ```
