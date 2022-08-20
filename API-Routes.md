@@ -1,5 +1,3 @@
-# AirBnB Clone
-
 ## API Documentation
 
 ## USER AUTHENTICATION/AUTHORIZATION
