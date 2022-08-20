@@ -20,4 +20,5 @@
             spot: {spotData for the booking}
         },
         optionalOrderedList: []
-    }```
+    }
+```
