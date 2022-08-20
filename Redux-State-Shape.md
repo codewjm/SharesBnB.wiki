@@ -1,4 +1,4 @@
-store = {
+```store = {
     session: {},
     spots: {
         spotId: {
@@ -20,4 +20,4 @@ store = {
             spot: {spotData for the booking}
         },
         optionalOrderedList: []
-    }
+    }```
