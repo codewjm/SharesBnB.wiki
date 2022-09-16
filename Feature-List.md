@@ -1,19 +1,31 @@
 # User Authentication
-* A new user can sign up and create an account from any page they have approved access to.
-* A new user can log into a demo account to skip the sign up process and demo the application.
-* An existing user can log into their account and access their spot listings and reviews.
-* Only a logged-in user can access the following features: 
+* New users can sign up and create an account from any page they have approved access to.
+* New users can log into a demo account to skip the sign up process and demo the application.
+* Only logged-in users can access the following features: 
   * Create a spot/listing.
-  * Create/Delete a review of a spot/listing (Note: the logged-in user must NOT be the owner of the spot).
-  * Create/Update/Delete a listing (Note: the logged-in user must be the owner/host of the listed spot).
+  * Create/Delete a review of a spot/listing (NOTE: the logged-in user MUST NOT BE the owner of the spot).
+  * Create/Update/Delete a listing (NOTE: the logged-in user MUST BE the owner/host of the listed spot).
   * Logout of account (Note: the logged-out user will be redirected to the home page).
   
 # Spots - CRUD
-* The splash page displays all available spot listings retrieved from database.
-* Each listing displayed on the splash page is contained within an individual card that includes a main photo of the spot followed by a brief 
-  description of the spot below.
-* Both new and existing users may click a listing to view all details regarding that listed spot.
-* 
+* All spot listings are displayed on the splash page (home page).
+* Any user can view all available spot listings.
+* Each spot listing displayed on the splash page is contained within an individual spot-card that includes:
+  * One photo of the spot listed.
+  * Brief details of the spot listing.
+* Any user can select a listing's spot-card to navigate to the page detailing available* information about that specific spot/listing. 
+* *NOTE
+* Logged-in users can perform the following Spots features: 
+  * Create a spot/listing.
+  * Update/Delete a listing (NOTE: the logged-in user MUST BE the owner/host of the listed spot).
+
 
 # Reviews - CRD
-* In Progress
+* Any user can view all reviews for any specific spot when viewing the respective individual spot page.
+* Logged-in users can perform the following Spots features:
+  * Create/Delete a review of a spot/listing (NOTE: the logged-in user MUST NOT BE the owner of that listed spot).
+* 
+
+
+
+
