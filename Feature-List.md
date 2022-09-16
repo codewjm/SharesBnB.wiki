@@ -10,13 +10,12 @@
   * Logout of account (Note: the logged-out user will be redirected to the home page).
   
 # Spots - CRUD
-* All spot listings are displayed on the splash page (home page).
-* Users can view all available spot listings.
+* Users can view all spot listings displayed on the splash page (home page).
 * Each spot listing displayed on the splash page is contained within an individual spot-card that includes:
   * One photo of the spot listed.
   * Brief details of the spot listing.
-* Users can select a listing's spot-card to navigate to the page detailing all available* information about that specific spot/listing. 
-  * *NOTE: Only a logged-in user who is the owner/host of the selected spot can view and/or access sensitive/privileged information pertaining to that spot.
+* Users can view all* in-depth information about a specific spot/listing on a selected spot page.
+  * *Only a logged-in user and owner/host of the selected spot can view and/or access that spot's sensitive/privileged information.
 * Logged-in users can perform the following Spots features: 
   * Create a spot listing.
   * Update/Delete a spot listing (NOTE: the logged-in user MUST BE the owner/host of the listed spot).
