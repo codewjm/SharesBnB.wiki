@@ -14,7 +14,7 @@
   * One photo of the spot listed.
   * Brief details of the spot listing.
 * Any user can select a listing's spot-card to navigate to the page detailing available* information about that specific spot/listing. 
-* *NOTE
+  * *NOTE: Only a logged-in user who is the owner/host of the selected spot can view and/or access sensitive/privileged information pertaining to that spot.
 * Logged-in users can perform the following Spots features: 
   * Create a spot/listing.
   * Update/Delete a listing (NOTE: the logged-in user MUST BE the owner/host of the listed spot).
