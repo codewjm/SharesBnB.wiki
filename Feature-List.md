@@ -11,7 +11,7 @@
   
 # Spots - CRUD
 * Users can view all spot listings displayed on the splash page (home page).
-* Each spot listing displayed on the splash page is contained within an individual spot-card that includes:
+* Each spot listing displayed on the splash page is contained within an individual spot-card that displays:
   * One photo of the spot listed.
   * Brief details of the spot listing.
 * Users can view all* in-depth information about a specific spot/listing on a selected spot page.
