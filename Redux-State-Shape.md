@@ -18,7 +18,7 @@ store = {
        userReviews: {
              reviewId: {
                   reviewData,
-                  User: {userData for who reviewed}
+                  User: {userData for current user's reviews}
              }
        }   
 }
