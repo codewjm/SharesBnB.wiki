@@ -5,7 +5,6 @@
   * Create a spot/listing.
   * Update/Delete a listing (NOTE: the logged-in user MUST BE the owner/host of the listed spot).
   * Create a review for a listed spot (NOTE: the logged-in user MUST NOT BE the owner of that listed spot).
-  * View their previous spot reviews.
   * Delete their review of a listed spot (NOTE: the logged-in user MUST NOT BE the owner of that listed spot).
   * Logout of account (Note: the logged-out user will be redirected to the home page).
   
@@ -14,8 +13,6 @@
 * Each spot listing displayed on the splash page is contained within an individual spot-card that displays:
   * One photo of the spot listed.
   * Brief details of the spot listing.
-* Users can view all* in-depth information about a specific spot/listing on a selected spot page.
-  * *Only a logged-in user and owner/host of the selected spot can view and/or access that spot's sensitive/privileged information.
 * Logged-in users can perform the following Spots features: 
   * Create a spot listing.
   * Update/Delete a spot listing (NOTE: the logged-in user MUST BE the owner/host of the listed spot).
