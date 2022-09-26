@@ -20,6 +20,7 @@ store = {
                   reviewData,
                   User: {userData for current user's reviews}
              }
-       }   
+       }  
+    } 
 }
 ```
