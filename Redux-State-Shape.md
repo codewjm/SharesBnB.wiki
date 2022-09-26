@@ -11,16 +11,16 @@ store = {
             {
              reviewId: {
                   reviewData,
-                  User: {userData for who reviewed}
-             }
-            }
-        ]
+                  User: {userData for who reviewed},
+             },
+            },
+        ],
        userReviews: {
              reviewId: {
                   reviewData,
-                  User: {userData for current user's reviews}
-             }
-       }  
-    } 
-}
+                  User: {userData for current user's reviews},
+             },
+       }, 
+    },
+},
 ```
